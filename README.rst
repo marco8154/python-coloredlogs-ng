@@ -28,8 +28,13 @@ Maintenance status
 
 This is a continuation of ``coloredlogs``, originally written by Peter Odding
 (`@xolox <https://github.com/xolox>`_), whose last release was 15.0.1 in 2021.
-The original author is not involved in this continuation. Should he return or
-want the project back, it will be handed over.
+Peter Odding maintains the original again (December 2026). For current Python
+versions, coloredlogs 15.0.1 still lacks the fix for the removed ``pipes``
+module in the converter, which is proposed in
+`xolox/python-coloredlogs#120 <https://github.com/xolox/python-coloredlogs/pull/120>`_.
+Once he releases a version with that fix, please use the original package.
+Until then this continuation stays available, but it is frozen: no further
+releases are planned.
 
 This continuation is **maintained by one person with AI agents, without
 independent review**. In practice that means:
